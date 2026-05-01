@@ -267,7 +267,7 @@ export default function Hero() {
 
                 {/* Spline viewer — AI robot scene */}
                 <spline-viewer
-                  url="https://prod.spline.design/kZBFKFsrTHBQHvhP-9aT/scene.splinecode"
+                  url="https://app.spline.design/community/file/8e45b398-58c1-4f44-af92-20166e6daf1b"
                   loading-anim-type="none"
                   style={{ width: "100%", height: "100%", borderRadius: "50%" }}
                 />
